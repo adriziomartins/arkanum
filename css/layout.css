@@ -1,0 +1,22 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  padding: 20px;
+  text-align: center;
+}
+
+.nav a {
+  margin: 0 10px;
+  color: var(--white);
+  text-decoration: none;
+}
